@@ -16,7 +16,7 @@ Install [AFRF Cashbook Lite 0.3.1 free from the Microsoft Store](https://apps.mi
 
 **[Download the portable Cashbook Lite 0.3.1 ZIP](https://github.com/afrfuniverse/afrf-cashbook-lite/releases/download/v0.3.1/AFRF-Cashbook-Lite-0.3.1-win-x64.zip)** · [Release notes and SHA-256 checksum](https://github.com/afrfuniverse/afrf-cashbook-lite/releases/tag/v0.3.1)
 
-Extract all files to a folder and open **AFRF.Cashbook.Lite.exe**. This build runs directly from that folder. The GitHub executable is unsigned.
+Extract all files to a folder and open **AFRF.Cashbook.Lite.exe**. This build runs directly from that folder. The GitHub executable is unsigned. Read the [software license](LICENSE.txt) included with the portable build.
 
 ## Screenshots
 
@@ -38,7 +38,7 @@ AFRF Cashbook Lite, Windows 11 (x64) için ücretsiz ve çevrimdışı bir kasa 
 
 **[Microsoft Store’dan ücretsiz yükleyin](https://apps.microsoft.com/detail/9P256QR4DXKQ)**.
 
-**[Windows 11 x64 için taşınabilir Cashbook Lite 0.3.1 ZIP dosyasını indirin](https://github.com/afrfuniverse/afrf-cashbook-lite/releases/download/v0.3.1/AFRF-Cashbook-Lite-0.3.1-win-x64.zip)**. Tüm dosyaları bir klasöre çıkarın ve **AFRF.Cashbook.Lite.exe** dosyasını açın. Uygulama kurulum gerektirmeden çalışır. GitHub sürümü dijital olarak imzalanmamıştır.
+**[Windows 11 x64 için taşınabilir Cashbook Lite 0.3.1 ZIP dosyasını indirin](https://github.com/afrfuniverse/afrf-cashbook-lite/releases/download/v0.3.1/AFRF-Cashbook-Lite-0.3.1-win-x64.zip)**. Tüm dosyaları bir klasöre çıkarın ve **AFRF.Cashbook.Lite.exe** dosyasını açın. Uygulama kurulum gerektirmeden çalışır. GitHub sürümü dijital olarak imzalanmamıştır. [Yazılım lisansı](LICENSE.tr.txt).
 
 - İşlemleri tarih veya kategoriye göre filtreleyin.
 - Kayıtları arşivleyin, geri alın ve başka bir bilgisayara taşımak için parola korumalı bir yedek oluşturun.
