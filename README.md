@@ -2,7 +2,7 @@
 
 Free offline cash ledger for Windows 11 (x64). Track cash, bank and petty cash accounts in one place. See what came in, what went out and whether the cash in your drawer matches the ledger.
 
-**[Install free from Microsoft Store](https://apps.microsoft.com/detail/9P256QR4DXKQ)** · [Portable ZIP](#github-zip) · [Türkçe](#türkçe) · [Watch the earlier demo](https://youtu.be/v4RI3hX917w)
+**[Install free from Microsoft Store](https://apps.microsoft.com/detail/9P256QR4DXKQ)** · [Portable ZIP](#github-zip) · [Türkçe](#türkçe) · [Watch the earlier demo](https://youtu.be/v4RI3hX917w) · [💖 Sponsor my work](https://github.com/sponsors/afrfuniverse)
 
 [Privacy policy](PRIVACY.md) · [Report a problem](https://github.com/afrfuniverse/afrf-cashbook-lite/issues/new/choose)
 
